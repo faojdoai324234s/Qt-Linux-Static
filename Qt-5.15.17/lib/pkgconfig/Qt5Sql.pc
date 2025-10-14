@@ -1,0 +1,14 @@
+prefix=/usr/local/Qt-5.15.17
+exec_prefix=${prefix}
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+
+Name: Qt5 Sql
+Description: Qt Sql module
+Version: 5.15.17
+Libs: -L${libdir} -lQt5Sql 
+Libs.private: -L/usr/lib/x86_64-linux-gnu -L/home/runner/work/Build-Qt/Build-Qt/lib /usr/local/Qt-5.15.17/lib/libQt5Core.a -lm -lz -lpcre2-16 -lzstd -lpthread    
+Cflags: -DQT_SQL_LIB -I${includedir}/QtSql -I${includedir}
+Requires: Qt5Core
+
